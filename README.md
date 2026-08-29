@@ -1,5 +1,9 @@
 # CareMate
 
+## Live Demo
+
+[Open CareMate](https://kaixuanfoo.github.io/CareMate/)
+
 CareMate is a preventive-health digital twin prototype that learns a user's lifestyle baseline, detects emerging patterns, explains what changed, supports context-aware health questions, and turns recommendations into personalised missions.
 
 ## Why CareMate?
